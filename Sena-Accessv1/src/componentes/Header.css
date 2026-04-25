@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Roboto';
+    color: #fff;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('./src/assets/fondo1.jpeg');
+    animation: moveBackground 30s linear infinite;
+    background-size: 68%;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
+
+@keyframes moveBackground {
+    from {
+        background-position: 0% center;
+    }
+    to { 
+        background-position: 100% center;
+    }
+}
+
+.barra-superior {
+    width: 100%;
+    height: 110px;
+    background: rgba(10, 10, 10, 0.55);
+    box-shadow: 0 15px 25px rgba(0,0,0,.6);
+    border: 2px solid rgba(170, 209, 170, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Sirve para aplicar el efecto de desenfoque al fondo */
+    display: flex;
+    align-items: center;
+    position: fixed;
+    /*top: 0;*/
+    /*z-index: 1000;*/
+}
+
+.img01 img { 
+    min-width: 200px;
+    width: 200px;
+    padding: 55px;
+}
+
+.menu-superior {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    justify-content: space-around;
+    margin-left: 50px;
+}
+.menu-superior a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+.menu-superior a:hover {
+    color: #02d914;
+    text-shadow: 0 0 5px #02d914;
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+    background: transparent;
+    height: 100%;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.5s;
+    color: #ffffff;
+    border: 2px solid rgba(2, 217, 20, 0.72);
+    cursor:pointer;
+    overflow: hidden;
+    font-family: 'Roboto';
+}
+
+.perfil img {
+    width: 110px;
+    height: auto;
+}
+.perfil span {
+    font-size: 23px;
+    white-space: nowrap; /*Sirve para evitar que el texto se divida en varias líneas */
+    margin-left: 10px;
+}
+
+/*Aplicar un hover en el boton*/
+.perfil:hover {
+    box-shadow: 0 0 5px #02e915,
+                0 0 25px #00d812,
+                0 0 50px #00eb14;
+    color: #02d914;
+    text-shadow: 0 0 5px #02d914;
+    font-weight: bold;
+}
+/*efecto al hacer clic en el botón*/
+.perfil:active {
+    transform: scale(0.95);
+    background: #02d914;
+    color: #fff;
+    transition: all 0.3s ease;
+}

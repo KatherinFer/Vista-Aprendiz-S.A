@@ -1,0 +1,63 @@
+.funciones {
+    position: fixed;
+    top: 118px;
+    text-align: center;
+    right: 10px;
+    width: 400px;
+    height: auto;
+    padding: 40px;
+    background: rgba(10, 10, 10, 0.55);
+    box-sizing: border-box;
+    box-shadow: 0 15px 25px rgba(0,0,0,.6);
+    border: 2px solid rgba(170, 209, 170, 0.2);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 1;
+}
+
+
+/*.hidden {
+    display: none; /* Oculta completamente el elemento al momento de entrar a la pagina */
+/*}*/
+
+.logousuario {
+    width: 140px;
+    height: auto;
+    display: block;
+    margin: 0 auto
+}
+
+.funciones h5 {
+    font-size: 29px;
+    
+}
+
+.funciones a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 20px;
+    color: #ffffff;
+    font-size: 23px;
+    text-decoration: none;
+    text-transform: uppercase;
+    overflow: hidden; 
+    white-space: nowrap;
+    transition: 0.5s;
+    margin-top: 41px; /*===============*/
+    letter-spacing: 4px;
+    border-radius: 10px;
+    border: 2px solid #02d914b9;
+    cursor: pointer;
+}
+
+.funciones a:hover {
+    background: #02d914;
+    color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #02e915,
+                0 0 25px #00d812,
+                0 0 50px #00eb14,
+                0 0 100px #00d612;
+    
+}
